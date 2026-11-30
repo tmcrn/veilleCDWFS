@@ -3282,5 +3282,87 @@
    "canaux_independants": 0
   },
   "liens_casses": []
+ },
+ {
+  "date": "2026-11-30",
+  "reconstitue": false,
+  "horizons": {
+   "streaming": {
+    "annonces": 24,
+    "periodes_terminees": 54,
+    "couverture_cadence": 35.2,
+    "couverture_categories": 100,
+    "sources_primaires": 95.8,
+    "croisement_2_sources": 41.7,
+    "score_qualite_sources": 78.4,
+    "sources_langue_origine": 91.2,
+    "sources_en_anglais": 100,
+    "glossaire_termes": 10,
+    "glossaire_couverture_tags": 57.1,
+    "signaux_faibles": 0,
+    "annonces_utilisees": 0,
+    "sources_non_classees": 0,
+    "delai_reception_jours": null,
+    "annonces_avec_date_detection": 0,
+    "liens_verifies": 34,
+    "liens_non_verifiables": 0,
+    "sante_liens": 100,
+    "tti_median_min": null,
+    "canaux_independants": 0
+   },
+   "ia": {
+    "annonces": 21,
+    "periodes_terminees": 27,
+    "couverture_cadence": 59.3,
+    "couverture_categories": 100,
+    "sources_primaires": 100,
+    "croisement_2_sources": 33.3,
+    "score_qualite_sources": 68.7,
+    "sources_langue_origine": 96.4,
+    "sources_en_anglais": 100,
+    "glossaire_termes": 10,
+    "glossaire_couverture_tags": 66.7,
+    "signaux_faibles": 0,
+    "annonces_utilisees": 0,
+    "sources_non_classees": 0,
+    "delai_reception_jours": null,
+    "annonces_avec_date_detection": 0,
+    "liens_verifies": 28,
+    "liens_non_verifiables": 0,
+    "sante_liens": 100,
+    "tti_median_min": null,
+    "canaux_independants": 0
+   },
+   "quantique": {
+    "annonces": 6,
+    "periodes_terminees": 4,
+    "couverture_cadence": 100,
+    "couverture_categories": 100,
+    "sources_primaires": 100,
+    "croisement_2_sources": 66.7,
+    "score_qualite_sources": 73.8,
+    "sources_langue_origine": 81.8,
+    "sources_en_anglais": 81.8,
+    "glossaire_termes": 10,
+    "glossaire_couverture_tags": 83.3,
+    "signaux_faibles": 0,
+    "annonces_utilisees": 0,
+    "sources_non_classees": 0,
+    "delai_reception_jours": null,
+    "annonces_avec_date_detection": 0,
+    "liens_verifies": 11,
+    "liens_non_verifiables": 0,
+    "sante_liens": 100,
+    "tti_median_min": null,
+    "canaux_independants": 0
+   }
+  },
+  "alerte": {
+   "tti_median_min": null,
+   "incidents_mesures": 0,
+   "tti_reference_min": 960,
+   "canaux_independants": 0
+  },
+  "liens_casses": []
  }
 ]
