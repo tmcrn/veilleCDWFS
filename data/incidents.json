@@ -20,5 +20,17 @@
     "push": true,
     "test": true,
     "lien": ""
+  },
+  {
+    "id": "test-2026-12-09T13:12",
+    "service": "Test d'alerte",
+    "titre": "Test du système d'alerte : si tu lis ceci, le canal fonctionne",
+    "debut": "2026-12-09T13:12:55.183Z",
+    "detecte": "2026-12-09T13:12:55.183Z",
+    "canal": "Test",
+    "delai_min": 0,
+    "push": true,
+    "test": true,
+    "lien": ""
   }
 ]
