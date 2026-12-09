@@ -8,5 +8,17 @@
     "delai_min": 960,
     "reference": true,
     "note": "Mesure de référence faite à la main. Début vers 16 h GMT d'après la presse, information le vendredi 13 novembre à 9 h heure de Paris (8 h GMT). Avant le système d'alerte."
+  },
+  {
+    "id": "test-2026-12-09T12:58",
+    "service": "Test d'alerte",
+    "titre": "Test du système d'alerte : si tu lis ceci, le canal fonctionne",
+    "debut": "2026-12-09T12:58:16.344Z",
+    "detecte": "2026-12-09T12:58:16.344Z",
+    "canal": "Test",
+    "delai_min": 0,
+    "push": true,
+    "test": true,
+    "lien": ""
   }
 ]
