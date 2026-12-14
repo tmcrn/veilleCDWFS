@@ -1,7 +1,7 @@
-KPIs hors cible au 2026-12-07 :
+KPIs hors cible au 2026-12-14 :
 
-- **P1 Couverture de la cadence** (Real-time data streaming) : 34.5 %, cible ≥ 50. Action : Sous la cible : ajouter au moins 2 sources officielles (blog, notes de version, flux RSS) pour le sujet dans les 14 jours, puis rouvrir l'objectif si le taux reste sous la cible 2 mois de suite.
-- **P1 Couverture de la cadence** (IA générative dans le dev) : 59.3 %, cible ≥ 70. Action : Sous la cible : ajouter au moins 2 sources officielles (blog, notes de version, flux RSS) pour le sujet dans les 14 jours, puis rouvrir l'objectif si le taux reste sous la cible 2 mois de suite.
+- **P1 Couverture de la cadence** (Real-time data streaming) : 33.9 %, cible ≥ 50. Action : Sous la cible : ajouter au moins 2 sources officielles (blog, notes de version, flux RSS) pour le sujet dans les 14 jours, puis rouvrir l'objectif si le taux reste sous la cible 2 mois de suite.
+- **P1 Couverture de la cadence** (IA générative dans le dev) : 57.1 %, cible ≥ 70. Action : Sous la cible : ajouter au moins 2 sources officielles (blog, notes de version, flux RSS) pour le sujet dans les 14 jours, puis rouvrir l'objectif si le taux reste sous la cible 2 mois de suite.
 - **Q2 Taux de recoupement (cross-check)** (Real-time data streaming) : 41.7 %, cible ≥ 50. Action : Sous la cible : pour chaque nouvelle annonce, chercher une deuxième source (note de version et dépôt de code, communiqué et dépôt réglementaire) avant de la publier.
 - **Q2 Taux de recoupement (cross-check)** (IA générative dans le dev) : 33.3 %, cible ≥ 50. Action : Sous la cible : pour chaque nouvelle annonce, chercher une deuxième source (note de version et dépôt de code, communiqué et dépôt réglementaire) avant de la publier.
 - **Q3 Source Quality Score** (IA générative dans le dev) : 68.7 /100, cible ≥ 70. Action : Sous la cible : ajouter une source indépendante (projet officiel, université, régulateur) aux annonces dont le score est le plus bas.
