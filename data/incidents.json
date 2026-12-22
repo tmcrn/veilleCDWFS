@@ -32,5 +32,17 @@
     "push": true,
     "test": true,
     "lien": ""
+  },
+  {
+    "id": "presse-2026-12-22",
+    "service": "Microsoft (presse)",
+    "titre": "8 articles sur une panne : Panne de Microsoft: Luc Frieden détaille les alternatives de l’État - Paperjam",
+    "debut": "2026-12-22T10:30:00.000Z",
+    "detecte": "2026-12-22T16:12:17.392Z",
+    "canal": "Presse (Google Actualités)",
+    "delai_min": 342,
+    "push": true,
+    "test": false,
+    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTHN6ZVVER00xT0I5T0Z0WTBNUl90TGxEc05kTENaYjBCMjRrZjQxQWdLLVRnZlpoOGh5dkxPQldocGxjeTBZVEdiTm13MGtyQ0pvd2JDTTBCbVlrRU5RRDVOdG5DMG1zUjZuUVVjVFVZbTU5cWV3anJjMXoyd2RCc0VZb2c2MElGbC1nVG1NVE5UTmZHNGlQZA?oc=5"
   }
 ]
